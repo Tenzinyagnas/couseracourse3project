@@ -1,0 +1,467 @@
+========== Batch Image Processing Started ==========
+Total images found: 0
+Processing...
+
+
+========== Processing Completed ==========
+Total images processed: 0
+Total time: 0.00s
+Output saved to: data/output/
+========== Batch Image Processing Started ==========
+Total images found: 0
+Processing...
+
+
+========== Processing Completed ==========
+Total images processed: 0
+Total time: 0.00s
+Output saved to: data/output/
+========== Batch Image Processing Started ==========
+[FATAL] No images found in: C:/Users/acer/Desktop/IIITD/7thSem/gpu_specialiazation/cudaprojectcourse3/data/input/aerials
+Accepted formats: .png, .jpg, .jpeg
+[2025-12-01 19:55:35] ========== Batch Image Processing Started ==========
+[2025-12-01 19:55:35] Total images found: 38
+[2025-12-01 19:55:35] Processing...
+
+[2025-12-01 19:55:35] [INFO] CUDA not available or no CUDA devices found. GPU path will be skipped.
+[2025-12-01 19:55:35] 1/38 [ERROR] CPU processing failed for 2.1.01.tiff  |  time: 0.008053s  |  error: 'charmap' codec can't encode character '\u2192' in position 41: character maps to <undefined>
+[2025-12-01 19:57:07] ========== Batch Image Processing Started ==========
+[2025-12-01 19:57:07] Total images found: 38
+[2025-12-01 19:57:07] Processing...
+
+[2025-12-01 19:57:07] [INFO] CUDA not available or no CUDA devices found. GPU path will be skipped.
+[2025-12-01 19:57:07] 1/38 CPU processed -> 2.1.01.tiff  |  CPU time: 0.005012s  | saved: processed_cpu_2.1.01.tiff
+[2025-12-01 19:57:07] 1/38 GPU skipped -> 2.1.01.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 2/38 CPU processed -> 2.1.02.tiff  |  CPU time: 0.002976s  | saved: processed_cpu_2.1.02.tiff
+[2025-12-01 19:57:07] 2/38 GPU skipped -> 2.1.02.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 3/38 CPU processed -> 2.1.03.tiff  |  CPU time: 0.003008s  | saved: processed_cpu_2.1.03.tiff
+[2025-12-01 19:57:07] 3/38 GPU skipped -> 2.1.03.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 4/38 CPU processed -> 2.1.04.tiff  |  CPU time: 0.003011s  | saved: processed_cpu_2.1.04.tiff
+[2025-12-01 19:57:07] 4/38 GPU skipped -> 2.1.04.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 5/38 CPU processed -> 2.1.05.tiff  |  CPU time: 0.002000s  | saved: processed_cpu_2.1.05.tiff
+[2025-12-01 19:57:07] 5/38 GPU skipped -> 2.1.05.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 6/38 CPU processed -> 2.1.06.tiff  |  CPU time: 0.002001s  | saved: processed_cpu_2.1.06.tiff
+[2025-12-01 19:57:07] 6/38 GPU skipped -> 2.1.06.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 7/38 CPU processed -> 2.1.07.tiff  |  CPU time: 0.001999s  | saved: processed_cpu_2.1.07.tiff
+[2025-12-01 19:57:07] 7/38 GPU skipped -> 2.1.07.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 8/38 CPU processed -> 2.1.08.tiff  |  CPU time: 0.003001s  | saved: processed_cpu_2.1.08.tiff
+[2025-12-01 19:57:07] 8/38 GPU skipped -> 2.1.08.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 9/38 CPU processed -> 2.1.09.tiff  |  CPU time: 0.003007s  | saved: processed_cpu_2.1.09.tiff
+[2025-12-01 19:57:07] 9/38 GPU skipped -> 2.1.09.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 10/38 CPU processed -> 2.1.10.tiff  |  CPU time: 0.003000s  | saved: processed_cpu_2.1.10.tiff
+[2025-12-01 19:57:07] 10/38 GPU skipped -> 2.1.10.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 11/38 CPU processed -> 2.1.11.tiff  |  CPU time: 0.001989s  | saved: processed_cpu_2.1.11.tiff
+[2025-12-01 19:57:07] 11/38 GPU skipped -> 2.1.11.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 12/38 CPU processed -> 2.1.12.tiff  |  CPU time: 0.003006s  | saved: processed_cpu_2.1.12.tiff
+[2025-12-01 19:57:07] 12/38 GPU skipped -> 2.1.12.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 13/38 CPU processed -> 2.2.01.tiff  |  CPU time: 0.010007s  | saved: processed_cpu_2.2.01.tiff
+[2025-12-01 19:57:07] 13/38 GPU skipped -> 2.2.01.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 14/38 CPU processed -> 2.2.02.tiff  |  CPU time: 0.009193s  | saved: processed_cpu_2.2.02.tiff
+[2025-12-01 19:57:07] 14/38 GPU skipped -> 2.2.02.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 15/38 CPU processed -> 2.2.03.tiff  |  CPU time: 0.010005s  | saved: processed_cpu_2.2.03.tiff
+[2025-12-01 19:57:07] 15/38 GPU skipped -> 2.2.03.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 16/38 CPU processed -> 2.2.04.tiff  |  CPU time: 0.009990s  | saved: processed_cpu_2.2.04.tiff
+[2025-12-01 19:57:07] 16/38 GPU skipped -> 2.2.04.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 17/38 CPU processed -> 2.2.05.tiff  |  CPU time: 0.010008s  | saved: processed_cpu_2.2.05.tiff
+[2025-12-01 19:57:07] 17/38 GPU skipped -> 2.2.05.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 18/38 CPU processed -> 2.2.06.tiff  |  CPU time: 0.010123s  | saved: processed_cpu_2.2.06.tiff
+[2025-12-01 19:57:07] 18/38 GPU skipped -> 2.2.06.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 19/38 CPU processed -> 2.2.07.tiff  |  CPU time: 0.011999s  | saved: processed_cpu_2.2.07.tiff
+[2025-12-01 19:57:07] 19/38 GPU skipped -> 2.2.07.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 20/38 CPU processed -> 2.2.08.tiff  |  CPU time: 0.013000s  | saved: processed_cpu_2.2.08.tiff
+[2025-12-01 19:57:07] 20/38 GPU skipped -> 2.2.08.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 21/38 CPU processed -> 2.2.09.tiff  |  CPU time: 0.011010s  | saved: processed_cpu_2.2.09.tiff
+[2025-12-01 19:57:07] 21/38 GPU skipped -> 2.2.09.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 22/38 CPU processed -> 2.2.10.tiff  |  CPU time: 0.011145s  | saved: processed_cpu_2.2.10.tiff
+[2025-12-01 19:57:07] 22/38 GPU skipped -> 2.2.10.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 23/38 CPU processed -> 2.2.11.tiff  |  CPU time: 0.010034s  | saved: processed_cpu_2.2.11.tiff
+[2025-12-01 19:57:07] 23/38 GPU skipped -> 2.2.11.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 24/38 CPU processed -> 2.2.12.tiff  |  CPU time: 0.009991s  | saved: processed_cpu_2.2.12.tiff
+[2025-12-01 19:57:07] 24/38 GPU skipped -> 2.2.12.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 25/38 CPU processed -> 2.2.13.tiff  |  CPU time: 0.011000s  | saved: processed_cpu_2.2.13.tiff
+[2025-12-01 19:57:07] 25/38 GPU skipped -> 2.2.13.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 26/38 CPU processed -> 2.2.14.tiff  |  CPU time: 0.009989s  | saved: processed_cpu_2.2.14.tiff
+[2025-12-01 19:57:07] 26/38 GPU skipped -> 2.2.14.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 27/38 CPU processed -> 2.2.15.tiff  |  CPU time: 0.009998s  | saved: processed_cpu_2.2.15.tiff
+[2025-12-01 19:57:07] 27/38 GPU skipped -> 2.2.15.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 28/38 CPU processed -> 2.2.16.tiff  |  CPU time: 0.010138s  | saved: processed_cpu_2.2.16.tiff
+[2025-12-01 19:57:07] 28/38 GPU skipped -> 2.2.16.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 29/38 CPU processed -> 2.2.17.tiff  |  CPU time: 0.010000s  | saved: processed_cpu_2.2.17.tiff
+[2025-12-01 19:57:07] 29/38 GPU skipped -> 2.2.17.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 30/38 CPU processed -> 2.2.18.tiff  |  CPU time: 0.011596s  | saved: processed_cpu_2.2.18.tiff
+[2025-12-01 19:57:07] 30/38 GPU skipped -> 2.2.18.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:07] 31/38 CPU processed -> 2.2.19.tiff  |  CPU time: 0.010267s  | saved: processed_cpu_2.2.19.tiff
+[2025-12-01 19:57:07] 31/38 GPU skipped -> 2.2.19.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 32/38 CPU processed -> 2.2.20.tiff  |  CPU time: 0.011000s  | saved: processed_cpu_2.2.20.tiff
+[2025-12-01 19:57:08] 32/38 GPU skipped -> 2.2.20.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 33/38 CPU processed -> 2.2.21.tiff  |  CPU time: 0.010256s  | saved: processed_cpu_2.2.21.tiff
+[2025-12-01 19:57:08] 33/38 GPU skipped -> 2.2.21.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 34/38 CPU processed -> 2.2.22.tiff  |  CPU time: 0.010008s  | saved: processed_cpu_2.2.22.tiff
+[2025-12-01 19:57:08] 34/38 GPU skipped -> 2.2.22.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 35/38 CPU processed -> 2.2.23.tiff  |  CPU time: 0.011002s  | saved: processed_cpu_2.2.23.tiff
+[2025-12-01 19:57:08] 35/38 GPU skipped -> 2.2.23.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 36/38 CPU processed -> 2.2.24.tiff  |  CPU time: 0.009939s  | saved: processed_cpu_2.2.24.tiff
+[2025-12-01 19:57:08] 36/38 GPU skipped -> 2.2.24.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 37/38 CPU processed -> 3.2.25.tiff  |  CPU time: 0.011171s  | saved: processed_cpu_3.2.25.tiff
+[2025-12-01 19:57:08] 37/38 GPU skipped -> 3.2.25.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 38/38 CPU processed -> wash-ir.tiff  |  CPU time: 0.047998s  | saved: processed_cpu_wash-ir.tiff
+[2025-12-01 19:57:08] 38/38 GPU skipped -> wash-ir.tiff  |  reason: CUDA not available
+[2025-12-01 19:57:08] 
+========== Processing Completed ==========
+[2025-12-01 19:57:08] Images attempted: 38
+[2025-12-01 19:57:08] CPU: successful = 38, total CPU time = 0.344875s, avg = 0.009076s
+[2025-12-01 19:57:08] GPU: not used (CUDA not available).
+[2025-12-01 19:57:08] Overall wall-clock time for entire run: 0.965472s
+[2025-12-01 19:57:08] Output saved to: C:/Users/acer/Desktop/IIITD/7thSem/gpu_specialiazation/cudaprojectcourse3/data/output
+[2025-12-01 20:08:22] ========== Batch Image Processing Started ==========
+[2025-12-01 20:08:22] Total images found: 38
+[2025-12-01 20:08:22] Processing...
+
+[2025-12-01 20:08:22] [INFO] CUDA not available or no CUDA devices found. GPU path will be skipped.
+[2025-12-01 20:08:22] 1/38 CPU processed -> 2.1.01.tiff  |  CPU time: 0.004999s  | saved: processed_cpu_2.1.01.tiff
+[2025-12-01 20:08:22] 1/38 GPU skipped -> 2.1.01.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 2/38 CPU processed -> 2.1.02.tiff  |  CPU time: 0.002003s  | saved: processed_cpu_2.1.02.tiff
+[2025-12-01 20:08:22] 2/38 GPU skipped -> 2.1.02.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 3/38 CPU processed -> 2.1.03.tiff  |  CPU time: 0.001996s  | saved: processed_cpu_2.1.03.tiff
+[2025-12-01 20:08:22] 3/38 GPU skipped -> 2.1.03.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 4/38 CPU processed -> 2.1.04.tiff  |  CPU time: 0.001999s  | saved: processed_cpu_2.1.04.tiff
+[2025-12-01 20:08:22] 4/38 GPU skipped -> 2.1.04.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 5/38 CPU processed -> 2.1.05.tiff  |  CPU time: 0.003007s  | saved: processed_cpu_2.1.05.tiff
+[2025-12-01 20:08:22] 5/38 GPU skipped -> 2.1.05.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 6/38 CPU processed -> 2.1.06.tiff  |  CPU time: 0.003000s  | saved: processed_cpu_2.1.06.tiff
+[2025-12-01 20:08:22] 6/38 GPU skipped -> 2.1.06.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 7/38 CPU processed -> 2.1.07.tiff  |  CPU time: 0.002988s  | saved: processed_cpu_2.1.07.tiff
+[2025-12-01 20:08:22] 7/38 GPU skipped -> 2.1.07.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 8/38 CPU processed -> 2.1.08.tiff  |  CPU time: 0.003006s  | saved: processed_cpu_2.1.08.tiff
+[2025-12-01 20:08:22] 8/38 GPU skipped -> 2.1.08.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 9/38 CPU processed -> 2.1.09.tiff  |  CPU time: 0.002009s  | saved: processed_cpu_2.1.09.tiff
+[2025-12-01 20:08:22] 9/38 GPU skipped -> 2.1.09.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 10/38 CPU processed -> 2.1.10.tiff  |  CPU time: 0.003005s  | saved: processed_cpu_2.1.10.tiff
+[2025-12-01 20:08:22] 10/38 GPU skipped -> 2.1.10.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 11/38 CPU processed -> 2.1.11.tiff  |  CPU time: 0.003000s  | saved: processed_cpu_2.1.11.tiff
+[2025-12-01 20:08:22] 11/38 GPU skipped -> 2.1.11.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 12/38 CPU processed -> 2.1.12.tiff  |  CPU time: 0.002429s  | saved: processed_cpu_2.1.12.tiff
+[2025-12-01 20:08:22] 12/38 GPU skipped -> 2.1.12.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 13/38 CPU processed -> 2.2.01.tiff  |  CPU time: 0.009993s  | saved: processed_cpu_2.2.01.tiff
+[2025-12-01 20:08:22] 13/38 GPU skipped -> 2.2.01.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 14/38 CPU processed -> 2.2.02.tiff  |  CPU time: 0.009993s  | saved: processed_cpu_2.2.02.tiff
+[2025-12-01 20:08:22] 14/38 GPU skipped -> 2.2.02.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 15/38 CPU processed -> 2.2.03.tiff  |  CPU time: 0.011001s  | saved: processed_cpu_2.2.03.tiff
+[2025-12-01 20:08:22] 15/38 GPU skipped -> 2.2.03.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 16/38 CPU processed -> 2.2.04.tiff  |  CPU time: 0.010984s  | saved: processed_cpu_2.2.04.tiff
+[2025-12-01 20:08:22] 16/38 GPU skipped -> 2.2.04.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 17/38 CPU processed -> 2.2.05.tiff  |  CPU time: 0.011000s  | saved: processed_cpu_2.2.05.tiff
+[2025-12-01 20:08:22] 17/38 GPU skipped -> 2.2.05.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 18/38 CPU processed -> 2.2.06.tiff  |  CPU time: 0.010000s  | saved: processed_cpu_2.2.06.tiff
+[2025-12-01 20:08:22] 18/38 GPU skipped -> 2.2.06.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 19/38 CPU processed -> 2.2.07.tiff  |  CPU time: 0.009999s  | saved: processed_cpu_2.2.07.tiff
+[2025-12-01 20:08:22] 19/38 GPU skipped -> 2.2.07.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 20/38 CPU processed -> 2.2.08.tiff  |  CPU time: 0.009993s  | saved: processed_cpu_2.2.08.tiff
+[2025-12-01 20:08:22] 20/38 GPU skipped -> 2.2.08.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 21/38 CPU processed -> 2.2.09.tiff  |  CPU time: 0.009993s  | saved: processed_cpu_2.2.09.tiff
+[2025-12-01 20:08:22] 21/38 GPU skipped -> 2.2.09.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 22/38 CPU processed -> 2.2.10.tiff  |  CPU time: 0.010000s  | saved: processed_cpu_2.2.10.tiff
+[2025-12-01 20:08:22] 22/38 GPU skipped -> 2.2.10.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 23/38 CPU processed -> 2.2.11.tiff  |  CPU time: 0.009999s  | saved: processed_cpu_2.2.11.tiff
+[2025-12-01 20:08:22] 23/38 GPU skipped -> 2.2.11.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 24/38 CPU processed -> 2.2.12.tiff  |  CPU time: 0.010998s  | saved: processed_cpu_2.2.12.tiff
+[2025-12-01 20:08:22] 24/38 GPU skipped -> 2.2.12.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 25/38 CPU processed -> 2.2.13.tiff  |  CPU time: 0.010010s  | saved: processed_cpu_2.2.13.tiff
+[2025-12-01 20:08:22] 25/38 GPU skipped -> 2.2.13.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 26/38 CPU processed -> 2.2.14.tiff  |  CPU time: 0.010002s  | saved: processed_cpu_2.2.14.tiff
+[2025-12-01 20:08:22] 26/38 GPU skipped -> 2.2.14.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 27/38 CPU processed -> 2.2.15.tiff  |  CPU time: 0.009984s  | saved: processed_cpu_2.2.15.tiff
+[2025-12-01 20:08:22] 27/38 GPU skipped -> 2.2.15.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 28/38 CPU processed -> 2.2.16.tiff  |  CPU time: 0.011008s  | saved: processed_cpu_2.2.16.tiff
+[2025-12-01 20:08:22] 28/38 GPU skipped -> 2.2.16.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 29/38 CPU processed -> 2.2.17.tiff  |  CPU time: 0.009999s  | saved: processed_cpu_2.2.17.tiff
+[2025-12-01 20:08:22] 29/38 GPU skipped -> 2.2.17.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 30/38 CPU processed -> 2.2.18.tiff  |  CPU time: 0.009998s  | saved: processed_cpu_2.2.18.tiff
+[2025-12-01 20:08:22] 30/38 GPU skipped -> 2.2.18.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 31/38 CPU processed -> 2.2.19.tiff  |  CPU time: 0.010008s  | saved: processed_cpu_2.2.19.tiff
+[2025-12-01 20:08:22] 31/38 GPU skipped -> 2.2.19.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 32/38 CPU processed -> 2.2.20.tiff  |  CPU time: 0.010008s  | saved: processed_cpu_2.2.20.tiff
+[2025-12-01 20:08:22] 32/38 GPU skipped -> 2.2.20.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 33/38 CPU processed -> 2.2.21.tiff  |  CPU time: 0.010007s  | saved: processed_cpu_2.2.21.tiff
+[2025-12-01 20:08:22] 33/38 GPU skipped -> 2.2.21.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 34/38 CPU processed -> 2.2.22.tiff  |  CPU time: 0.011003s  | saved: processed_cpu_2.2.22.tiff
+[2025-12-01 20:08:22] 34/38 GPU skipped -> 2.2.22.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:22] 35/38 CPU processed -> 2.2.23.tiff  |  CPU time: 0.010000s  | saved: processed_cpu_2.2.23.tiff
+[2025-12-01 20:08:22] 35/38 GPU skipped -> 2.2.23.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:23] 36/38 CPU processed -> 2.2.24.tiff  |  CPU time: 0.009993s  | saved: processed_cpu_2.2.24.tiff
+[2025-12-01 20:08:23] 36/38 GPU skipped -> 2.2.24.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:23] 37/38 CPU processed -> 3.2.25.tiff  |  CPU time: 0.009013s  | saved: processed_cpu_3.2.25.tiff
+[2025-12-01 20:08:23] 37/38 GPU skipped -> 3.2.25.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:23] 38/38 CPU processed -> wash-ir.tiff  |  CPU time: 0.046999s  | saved: processed_cpu_wash-ir.tiff
+[2025-12-01 20:08:23] 38/38 GPU skipped -> wash-ir.tiff  |  reason: CUDA not available
+[2025-12-01 20:08:23] 
+========== Processing Completed ==========
+[2025-12-01 20:08:23] Images attempted: 38
+[2025-12-01 20:08:23] CPU: successful = 38, total CPU time = 0.335427s, avg = 0.008827s
+[2025-12-01 20:08:23] GPU: not used (CUDA not available).
+[2025-12-01 20:08:23] Overall wall-clock time for entire run: 0.958656s
+[2025-12-01 20:08:23] Output saved to: C:/Users/acer/Desktop/IIITD/7thSem/gpu_specialiazation/cudaprojectcourse3/data/output
+[2025-12-01 20:20:38] ========== Batch Image Processing Started ==========
+[2025-12-01 20:20:38] Total images found: 38
+[2025-12-01 20:20:38] Processing...
+
+[2025-12-01 20:20:38] [INFO] CUDA not available or no CUDA devices found. GPU path will be skipped.
+[2025-12-01 20:20:38] 1/38 CPU processed -> 2.1.01.tiff  |  CPU time: 0.004024s  | saved: processed_cpu_2.1.01.tiff
+[2025-12-01 20:20:38] 1/38 GPU skipped -> 2.1.01.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 2/38 CPU processed -> 2.1.02.tiff  |  CPU time: 0.002437s  | saved: processed_cpu_2.1.02.tiff
+[2025-12-01 20:20:38] 2/38 GPU skipped -> 2.1.02.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 3/38 CPU processed -> 2.1.03.tiff  |  CPU time: 0.002544s  | saved: processed_cpu_2.1.03.tiff
+[2025-12-01 20:20:38] 3/38 GPU skipped -> 2.1.03.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 4/38 CPU processed -> 2.1.04.tiff  |  CPU time: 0.002445s  | saved: processed_cpu_2.1.04.tiff
+[2025-12-01 20:20:38] 4/38 GPU skipped -> 2.1.04.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 5/38 CPU processed -> 2.1.05.tiff  |  CPU time: 0.002502s  | saved: processed_cpu_2.1.05.tiff
+[2025-12-01 20:20:38] 5/38 GPU skipped -> 2.1.05.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 6/38 CPU processed -> 2.1.06.tiff  |  CPU time: 0.002429s  | saved: processed_cpu_2.1.06.tiff
+[2025-12-01 20:20:38] 6/38 GPU skipped -> 2.1.06.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 7/38 CPU processed -> 2.1.07.tiff  |  CPU time: 0.002592s  | saved: processed_cpu_2.1.07.tiff
+[2025-12-01 20:20:38] 7/38 GPU skipped -> 2.1.07.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 8/38 CPU processed -> 2.1.08.tiff  |  CPU time: 0.002387s  | saved: processed_cpu_2.1.08.tiff
+[2025-12-01 20:20:38] 8/38 GPU skipped -> 2.1.08.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 9/38 CPU processed -> 2.1.09.tiff  |  CPU time: 0.002640s  | saved: processed_cpu_2.1.09.tiff
+[2025-12-01 20:20:38] 9/38 GPU skipped -> 2.1.09.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 10/38 CPU processed -> 2.1.10.tiff  |  CPU time: 0.002527s  | saved: processed_cpu_2.1.10.tiff
+[2025-12-01 20:20:38] 10/38 GPU skipped -> 2.1.10.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 11/38 CPU processed -> 2.1.11.tiff  |  CPU time: 0.002782s  | saved: processed_cpu_2.1.11.tiff
+[2025-12-01 20:20:38] 11/38 GPU skipped -> 2.1.11.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 12/38 CPU processed -> 2.1.12.tiff  |  CPU time: 0.002639s  | saved: processed_cpu_2.1.12.tiff
+[2025-12-01 20:20:38] 12/38 GPU skipped -> 2.1.12.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 13/38 CPU processed -> 2.2.01.tiff  |  CPU time: 0.009606s  | saved: processed_cpu_2.2.01.tiff
+[2025-12-01 20:20:38] 13/38 GPU skipped -> 2.2.01.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 14/38 CPU processed -> 2.2.02.tiff  |  CPU time: 0.009742s  | saved: processed_cpu_2.2.02.tiff
+[2025-12-01 20:20:38] 14/38 GPU skipped -> 2.2.02.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 15/38 CPU processed -> 2.2.03.tiff  |  CPU time: 0.009730s  | saved: processed_cpu_2.2.03.tiff
+[2025-12-01 20:20:38] 15/38 GPU skipped -> 2.2.03.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 16/38 CPU processed -> 2.2.04.tiff  |  CPU time: 0.010887s  | saved: processed_cpu_2.2.04.tiff
+[2025-12-01 20:20:38] 16/38 GPU skipped -> 2.2.04.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 17/38 CPU processed -> 2.2.05.tiff  |  CPU time: 0.009669s  | saved: processed_cpu_2.2.05.tiff
+[2025-12-01 20:20:38] 17/38 GPU skipped -> 2.2.05.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 18/38 CPU processed -> 2.2.06.tiff  |  CPU time: 0.009627s  | saved: processed_cpu_2.2.06.tiff
+[2025-12-01 20:20:38] 18/38 GPU skipped -> 2.2.06.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 19/38 CPU processed -> 2.2.07.tiff  |  CPU time: 0.009700s  | saved: processed_cpu_2.2.07.tiff
+[2025-12-01 20:20:38] 19/38 GPU skipped -> 2.2.07.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 20/38 CPU processed -> 2.2.08.tiff  |  CPU time: 0.009982s  | saved: processed_cpu_2.2.08.tiff
+[2025-12-01 20:20:38] 20/38 GPU skipped -> 2.2.08.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 21/38 CPU processed -> 2.2.09.tiff  |  CPU time: 0.010464s  | saved: processed_cpu_2.2.09.tiff
+[2025-12-01 20:20:38] 21/38 GPU skipped -> 2.2.09.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 22/38 CPU processed -> 2.2.10.tiff  |  CPU time: 0.010222s  | saved: processed_cpu_2.2.10.tiff
+[2025-12-01 20:20:38] 22/38 GPU skipped -> 2.2.10.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 23/38 CPU processed -> 2.2.11.tiff  |  CPU time: 0.009460s  | saved: processed_cpu_2.2.11.tiff
+[2025-12-01 20:20:38] 23/38 GPU skipped -> 2.2.11.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 24/38 CPU processed -> 2.2.12.tiff  |  CPU time: 0.009603s  | saved: processed_cpu_2.2.12.tiff
+[2025-12-01 20:20:38] 24/38 GPU skipped -> 2.2.12.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 25/38 CPU processed -> 2.2.13.tiff  |  CPU time: 0.010288s  | saved: processed_cpu_2.2.13.tiff
+[2025-12-01 20:20:38] 25/38 GPU skipped -> 2.2.13.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 26/38 CPU processed -> 2.2.14.tiff  |  CPU time: 0.010542s  | saved: processed_cpu_2.2.14.tiff
+[2025-12-01 20:20:38] 26/38 GPU skipped -> 2.2.14.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 27/38 CPU processed -> 2.2.15.tiff  |  CPU time: 0.009767s  | saved: processed_cpu_2.2.15.tiff
+[2025-12-01 20:20:38] 27/38 GPU skipped -> 2.2.15.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 28/38 CPU processed -> 2.2.16.tiff  |  CPU time: 0.010043s  | saved: processed_cpu_2.2.16.tiff
+[2025-12-01 20:20:38] 28/38 GPU skipped -> 2.2.16.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 29/38 CPU processed -> 2.2.17.tiff  |  CPU time: 0.010171s  | saved: processed_cpu_2.2.17.tiff
+[2025-12-01 20:20:38] 29/38 GPU skipped -> 2.2.17.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 30/38 CPU processed -> 2.2.18.tiff  |  CPU time: 0.010186s  | saved: processed_cpu_2.2.18.tiff
+[2025-12-01 20:20:38] 30/38 GPU skipped -> 2.2.18.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 31/38 CPU processed -> 2.2.19.tiff  |  CPU time: 0.011292s  | saved: processed_cpu_2.2.19.tiff
+[2025-12-01 20:20:38] 31/38 GPU skipped -> 2.2.19.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 32/38 CPU processed -> 2.2.20.tiff  |  CPU time: 0.009710s  | saved: processed_cpu_2.2.20.tiff
+[2025-12-01 20:20:38] 32/38 GPU skipped -> 2.2.20.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 33/38 CPU processed -> 2.2.21.tiff  |  CPU time: 0.010066s  | saved: processed_cpu_2.2.21.tiff
+[2025-12-01 20:20:38] 33/38 GPU skipped -> 2.2.21.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 34/38 CPU processed -> 2.2.22.tiff  |  CPU time: 0.009829s  | saved: processed_cpu_2.2.22.tiff
+[2025-12-01 20:20:38] 34/38 GPU skipped -> 2.2.22.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 35/38 CPU processed -> 2.2.23.tiff  |  CPU time: 0.009936s  | saved: processed_cpu_2.2.23.tiff
+[2025-12-01 20:20:38] 35/38 GPU skipped -> 2.2.23.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 36/38 CPU processed -> 2.2.24.tiff  |  CPU time: 0.009802s  | saved: processed_cpu_2.2.24.tiff
+[2025-12-01 20:20:38] 36/38 GPU skipped -> 2.2.24.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:38] 37/38 CPU processed -> 3.2.25.tiff  |  CPU time: 0.010512s  | saved: processed_cpu_3.2.25.tiff
+[2025-12-01 20:20:38] 37/38 GPU skipped -> 3.2.25.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:39] 38/38 CPU processed -> wash-ir.tiff  |  CPU time: 0.046280s  | saved: processed_cpu_wash-ir.tiff
+[2025-12-01 20:20:39] 38/38 GPU skipped -> wash-ir.tiff  |  reason: CUDA not available
+[2025-12-01 20:20:39] 
+========== Processing Completed ==========
+[2025-12-01 20:20:39] Images attempted: 38
+[2025-12-01 20:20:39] CPU: successful = 38, total CPU time = 0.329064s, avg = 0.008660s
+[2025-12-01 20:20:39] GPU: not used (CUDA not available).
+[2025-12-01 20:20:39] Overall wall-clock time for entire run: 0.918862s
+[2025-12-01 20:20:39] Output saved to: C:/Users/acer/Desktop/IIITD/7thSem/gpu_specialiazation/cudaprojectcourse3/data/output
+[2025-12-01 21:24:24] ========== Batch Image Processing Started ==========
+[2025-12-01 21:24:24] Total images found: 38
+[2025-12-01 21:24:24] Processing...
+
+[2025-12-01 21:24:24] [INFO] CUDA not available or no CUDA devices found. GPU path will be skipped.
+[2025-12-01 21:24:24] 1/38 CPU processed -> 2.1.01.tiff  |  CPU time: 0.004221s  | saved: processed_cpu_2.1.01.tiff
+[2025-12-01 21:24:24] 1/38 GPU skipped -> 2.1.01.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 2/38 CPU processed -> 2.1.02.tiff  |  CPU time: 0.002445s  | saved: processed_cpu_2.1.02.tiff
+[2025-12-01 21:24:24] 2/38 GPU skipped -> 2.1.02.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 3/38 CPU processed -> 2.1.03.tiff  |  CPU time: 0.002394s  | saved: processed_cpu_2.1.03.tiff
+[2025-12-01 21:24:24] 3/38 GPU skipped -> 2.1.03.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 4/38 CPU processed -> 2.1.04.tiff  |  CPU time: 0.002578s  | saved: processed_cpu_2.1.04.tiff
+[2025-12-01 21:24:24] 4/38 GPU skipped -> 2.1.04.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 5/38 CPU processed -> 2.1.05.tiff  |  CPU time: 0.002521s  | saved: processed_cpu_2.1.05.tiff
+[2025-12-01 21:24:24] 5/38 GPU skipped -> 2.1.05.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 6/38 CPU processed -> 2.1.06.tiff  |  CPU time: 0.002610s  | saved: processed_cpu_2.1.06.tiff
+[2025-12-01 21:24:24] 6/38 GPU skipped -> 2.1.06.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 7/38 CPU processed -> 2.1.07.tiff  |  CPU time: 0.002722s  | saved: processed_cpu_2.1.07.tiff
+[2025-12-01 21:24:24] 7/38 GPU skipped -> 2.1.07.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 8/38 CPU processed -> 2.1.08.tiff  |  CPU time: 0.002414s  | saved: processed_cpu_2.1.08.tiff
+[2025-12-01 21:24:24] 8/38 GPU skipped -> 2.1.08.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 9/38 CPU processed -> 2.1.09.tiff  |  CPU time: 0.003252s  | saved: processed_cpu_2.1.09.tiff
+[2025-12-01 21:24:24] 9/38 GPU skipped -> 2.1.09.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 10/38 CPU processed -> 2.1.10.tiff  |  CPU time: 0.002611s  | saved: processed_cpu_2.1.10.tiff
+[2025-12-01 21:24:24] 10/38 GPU skipped -> 2.1.10.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 11/38 CPU processed -> 2.1.11.tiff  |  CPU time: 0.002364s  | saved: processed_cpu_2.1.11.tiff
+[2025-12-01 21:24:24] 11/38 GPU skipped -> 2.1.11.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 12/38 CPU processed -> 2.1.12.tiff  |  CPU time: 0.002830s  | saved: processed_cpu_2.1.12.tiff
+[2025-12-01 21:24:24] 12/38 GPU skipped -> 2.1.12.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 13/38 CPU processed -> 2.2.01.tiff  |  CPU time: 0.011403s  | saved: processed_cpu_2.2.01.tiff
+[2025-12-01 21:24:24] 13/38 GPU skipped -> 2.2.01.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 14/38 CPU processed -> 2.2.02.tiff  |  CPU time: 0.010276s  | saved: processed_cpu_2.2.02.tiff
+[2025-12-01 21:24:24] 14/38 GPU skipped -> 2.2.02.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 15/38 CPU processed -> 2.2.03.tiff  |  CPU time: 0.010574s  | saved: processed_cpu_2.2.03.tiff
+[2025-12-01 21:24:24] 15/38 GPU skipped -> 2.2.03.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 16/38 CPU processed -> 2.2.04.tiff  |  CPU time: 0.009819s  | saved: processed_cpu_2.2.04.tiff
+[2025-12-01 21:24:24] 16/38 GPU skipped -> 2.2.04.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 17/38 CPU processed -> 2.2.05.tiff  |  CPU time: 0.010368s  | saved: processed_cpu_2.2.05.tiff
+[2025-12-01 21:24:24] 17/38 GPU skipped -> 2.2.05.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 18/38 CPU processed -> 2.2.06.tiff  |  CPU time: 0.010221s  | saved: processed_cpu_2.2.06.tiff
+[2025-12-01 21:24:24] 18/38 GPU skipped -> 2.2.06.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 19/38 CPU processed -> 2.2.07.tiff  |  CPU time: 0.009568s  | saved: processed_cpu_2.2.07.tiff
+[2025-12-01 21:24:24] 19/38 GPU skipped -> 2.2.07.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 20/38 CPU processed -> 2.2.08.tiff  |  CPU time: 0.010471s  | saved: processed_cpu_2.2.08.tiff
+[2025-12-01 21:24:24] 20/38 GPU skipped -> 2.2.08.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 21/38 CPU processed -> 2.2.09.tiff  |  CPU time: 0.009444s  | saved: processed_cpu_2.2.09.tiff
+[2025-12-01 21:24:24] 21/38 GPU skipped -> 2.2.09.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 22/38 CPU processed -> 2.2.10.tiff  |  CPU time: 0.009350s  | saved: processed_cpu_2.2.10.tiff
+[2025-12-01 21:24:24] 22/38 GPU skipped -> 2.2.10.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:24] 23/38 CPU processed -> 2.2.11.tiff  |  CPU time: 0.009788s  | saved: processed_cpu_2.2.11.tiff
+[2025-12-01 21:24:24] 23/38 GPU skipped -> 2.2.11.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 24/38 CPU processed -> 2.2.12.tiff  |  CPU time: 0.009892s  | saved: processed_cpu_2.2.12.tiff
+[2025-12-01 21:24:25] 24/38 GPU skipped -> 2.2.12.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 25/38 CPU processed -> 2.2.13.tiff  |  CPU time: 0.009496s  | saved: processed_cpu_2.2.13.tiff
+[2025-12-01 21:24:25] 25/38 GPU skipped -> 2.2.13.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 26/38 CPU processed -> 2.2.14.tiff  |  CPU time: 0.009771s  | saved: processed_cpu_2.2.14.tiff
+[2025-12-01 21:24:25] 26/38 GPU skipped -> 2.2.14.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 27/38 CPU processed -> 2.2.15.tiff  |  CPU time: 0.010318s  | saved: processed_cpu_2.2.15.tiff
+[2025-12-01 21:24:25] 27/38 GPU skipped -> 2.2.15.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 28/38 CPU processed -> 2.2.16.tiff  |  CPU time: 0.011105s  | saved: processed_cpu_2.2.16.tiff
+[2025-12-01 21:24:25] 28/38 GPU skipped -> 2.2.16.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 29/38 CPU processed -> 2.2.17.tiff  |  CPU time: 0.010119s  | saved: processed_cpu_2.2.17.tiff
+[2025-12-01 21:24:25] 29/38 GPU skipped -> 2.2.17.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 30/38 CPU processed -> 2.2.18.tiff  |  CPU time: 0.009838s  | saved: processed_cpu_2.2.18.tiff
+[2025-12-01 21:24:25] 30/38 GPU skipped -> 2.2.18.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 31/38 CPU processed -> 2.2.19.tiff  |  CPU time: 0.009766s  | saved: processed_cpu_2.2.19.tiff
+[2025-12-01 21:24:25] 31/38 GPU skipped -> 2.2.19.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 32/38 CPU processed -> 2.2.20.tiff  |  CPU time: 0.012993s  | saved: processed_cpu_2.2.20.tiff
+[2025-12-01 21:24:25] 32/38 GPU skipped -> 2.2.20.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 33/38 CPU processed -> 2.2.21.tiff  |  CPU time: 0.010175s  | saved: processed_cpu_2.2.21.tiff
+[2025-12-01 21:24:25] 33/38 GPU skipped -> 2.2.21.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 34/38 CPU processed -> 2.2.22.tiff  |  CPU time: 0.010354s  | saved: processed_cpu_2.2.22.tiff
+[2025-12-01 21:24:25] 34/38 GPU skipped -> 2.2.22.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 35/38 CPU processed -> 2.2.23.tiff  |  CPU time: 0.010019s  | saved: processed_cpu_2.2.23.tiff
+[2025-12-01 21:24:25] 35/38 GPU skipped -> 2.2.23.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 36/38 CPU processed -> 2.2.24.tiff  |  CPU time: 0.009360s  | saved: processed_cpu_2.2.24.tiff
+[2025-12-01 21:24:25] 36/38 GPU skipped -> 2.2.24.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 37/38 CPU processed -> 3.2.25.tiff  |  CPU time: 0.010158s  | saved: processed_cpu_3.2.25.tiff
+[2025-12-01 21:24:25] 37/38 GPU skipped -> 3.2.25.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 38/38 CPU processed -> wash-ir.tiff  |  CPU time: 0.051160s  | saved: processed_cpu_wash-ir.tiff
+[2025-12-01 21:24:25] 38/38 GPU skipped -> wash-ir.tiff  |  reason: CUDA not available
+[2025-12-01 21:24:25] 
+========== Processing Completed ==========
+[2025-12-01 21:24:25] Images attempted: 38
+[2025-12-01 21:24:25] CPU: successful = 38, total CPU time = 0.338766s, avg = 0.008915s
+[2025-12-01 21:24:25] GPU: not used (CUDA not available).
+[2025-12-01 21:24:25] Overall wall-clock time for entire run: 1.486547s
+[2025-12-01 21:24:25] Output saved to: C:/Users/acer/Desktop/IIITD/7thSem/gpu_specialiazation/cudaprojectcourse3/data/output
+[2025-12-01 22:27:18] ========== Batch Image Processing Started ==========
+[2025-12-01 22:27:18] Total images found: 38
+[2025-12-01 22:27:18] Processing...
+
+[2025-12-01 22:27:18] [INFO] CUDA not available or no CUDA devices found. GPU path will be skipped.
+[2025-12-01 22:27:19] 1/38 CPU processed -> 2.1.01.tiff  |  CPU time: 0.015628s  | saved: processed_cpu_2.1.01.tiff
+[2025-12-01 22:27:19] 1/38 GPU skipped -> 2.1.01.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 2/38 CPU processed -> 2.1.02.tiff  |  CPU time: 0.003097s  | saved: processed_cpu_2.1.02.tiff
+[2025-12-01 22:27:19] 2/38 GPU skipped -> 2.1.02.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 3/38 CPU processed -> 2.1.03.tiff  |  CPU time: 0.001993s  | saved: processed_cpu_2.1.03.tiff
+[2025-12-01 22:27:19] 3/38 GPU skipped -> 2.1.03.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 4/38 CPU processed -> 2.1.04.tiff  |  CPU time: 0.003082s  | saved: processed_cpu_2.1.04.tiff
+[2025-12-01 22:27:19] 4/38 GPU skipped -> 2.1.04.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 5/38 CPU processed -> 2.1.05.tiff  |  CPU time: 0.003092s  | saved: processed_cpu_2.1.05.tiff
+[2025-12-01 22:27:19] 5/38 GPU skipped -> 2.1.05.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 6/38 CPU processed -> 2.1.06.tiff  |  CPU time: 0.002980s  | saved: processed_cpu_2.1.06.tiff
+[2025-12-01 22:27:19] 6/38 GPU skipped -> 2.1.06.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 7/38 CPU processed -> 2.1.07.tiff  |  CPU time: 0.003008s  | saved: processed_cpu_2.1.07.tiff
+[2025-12-01 22:27:19] 7/38 GPU skipped -> 2.1.07.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 8/38 CPU processed -> 2.1.08.tiff  |  CPU time: 0.002999s  | saved: processed_cpu_2.1.08.tiff
+[2025-12-01 22:27:19] 8/38 GPU skipped -> 2.1.08.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 9/38 CPU processed -> 2.1.09.tiff  |  CPU time: 0.002996s  | saved: processed_cpu_2.1.09.tiff
+[2025-12-01 22:27:19] 9/38 GPU skipped -> 2.1.09.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 10/38 CPU processed -> 2.1.10.tiff  |  CPU time: 0.004049s  | saved: processed_cpu_2.1.10.tiff
+[2025-12-01 22:27:19] 10/38 GPU skipped -> 2.1.10.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 11/38 CPU processed -> 2.1.11.tiff  |  CPU time: 0.002990s  | saved: processed_cpu_2.1.11.tiff
+[2025-12-01 22:27:19] 11/38 GPU skipped -> 2.1.11.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 12/38 CPU processed -> 2.1.12.tiff  |  CPU time: 0.002996s  | saved: processed_cpu_2.1.12.tiff
+[2025-12-01 22:27:19] 12/38 GPU skipped -> 2.1.12.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 13/38 CPU processed -> 2.2.01.tiff  |  CPU time: 0.013592s  | saved: processed_cpu_2.2.01.tiff
+[2025-12-01 22:27:19] 13/38 GPU skipped -> 2.2.01.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 14/38 CPU processed -> 2.2.02.tiff  |  CPU time: 0.012926s  | saved: processed_cpu_2.2.02.tiff
+[2025-12-01 22:27:19] 14/38 GPU skipped -> 2.2.02.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 15/38 CPU processed -> 2.2.03.tiff  |  CPU time: 0.013019s  | saved: processed_cpu_2.2.03.tiff
+[2025-12-01 22:27:19] 15/38 GPU skipped -> 2.2.03.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 16/38 CPU processed -> 2.2.04.tiff  |  CPU time: 0.013904s  | saved: processed_cpu_2.2.04.tiff
+[2025-12-01 22:27:19] 16/38 GPU skipped -> 2.2.04.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 17/38 CPU processed -> 2.2.05.tiff  |  CPU time: 0.012930s  | saved: processed_cpu_2.2.05.tiff
+[2025-12-01 22:27:19] 17/38 GPU skipped -> 2.2.05.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 18/38 CPU processed -> 2.2.06.tiff  |  CPU time: 0.013382s  | saved: processed_cpu_2.2.06.tiff
+[2025-12-01 22:27:19] 18/38 GPU skipped -> 2.2.06.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 19/38 CPU processed -> 2.2.07.tiff  |  CPU time: 0.012995s  | saved: processed_cpu_2.2.07.tiff
+[2025-12-01 22:27:19] 19/38 GPU skipped -> 2.2.07.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 20/38 CPU processed -> 2.2.08.tiff  |  CPU time: 0.014045s  | saved: processed_cpu_2.2.08.tiff
+[2025-12-01 22:27:19] 20/38 GPU skipped -> 2.2.08.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 21/38 CPU processed -> 2.2.09.tiff  |  CPU time: 0.015026s  | saved: processed_cpu_2.2.09.tiff
+[2025-12-01 22:27:19] 21/38 GPU skipped -> 2.2.09.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 22/38 CPU processed -> 2.2.10.tiff  |  CPU time: 0.013041s  | saved: processed_cpu_2.2.10.tiff
+[2025-12-01 22:27:19] 22/38 GPU skipped -> 2.2.10.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 23/38 CPU processed -> 2.2.11.tiff  |  CPU time: 0.013091s  | saved: processed_cpu_2.2.11.tiff
+[2025-12-01 22:27:19] 23/38 GPU skipped -> 2.2.11.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 24/38 CPU processed -> 2.2.12.tiff  |  CPU time: 0.012042s  | saved: processed_cpu_2.2.12.tiff
+[2025-12-01 22:27:19] 24/38 GPU skipped -> 2.2.12.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 25/38 CPU processed -> 2.2.13.tiff  |  CPU time: 0.013004s  | saved: processed_cpu_2.2.13.tiff
+[2025-12-01 22:27:19] 25/38 GPU skipped -> 2.2.13.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 26/38 CPU processed -> 2.2.14.tiff  |  CPU time: 0.012958s  | saved: processed_cpu_2.2.14.tiff
+[2025-12-01 22:27:19] 26/38 GPU skipped -> 2.2.14.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 27/38 CPU processed -> 2.2.15.tiff  |  CPU time: 0.012444s  | saved: processed_cpu_2.2.15.tiff
+[2025-12-01 22:27:19] 27/38 GPU skipped -> 2.2.15.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 28/38 CPU processed -> 2.2.16.tiff  |  CPU time: 0.012028s  | saved: processed_cpu_2.2.16.tiff
+[2025-12-01 22:27:19] 28/38 GPU skipped -> 2.2.16.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 29/38 CPU processed -> 2.2.17.tiff  |  CPU time: 0.013003s  | saved: processed_cpu_2.2.17.tiff
+[2025-12-01 22:27:19] 29/38 GPU skipped -> 2.2.17.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 30/38 CPU processed -> 2.2.18.tiff  |  CPU time: 0.012974s  | saved: processed_cpu_2.2.18.tiff
+[2025-12-01 22:27:19] 30/38 GPU skipped -> 2.2.18.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 31/38 CPU processed -> 2.2.19.tiff  |  CPU time: 0.011723s  | saved: processed_cpu_2.2.19.tiff
+[2025-12-01 22:27:19] 31/38 GPU skipped -> 2.2.19.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 32/38 CPU processed -> 2.2.20.tiff  |  CPU time: 0.013097s  | saved: processed_cpu_2.2.20.tiff
+[2025-12-01 22:27:19] 32/38 GPU skipped -> 2.2.20.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 33/38 CPU processed -> 2.2.21.tiff  |  CPU time: 0.013189s  | saved: processed_cpu_2.2.21.tiff
+[2025-12-01 22:27:19] 33/38 GPU skipped -> 2.2.21.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:19] 34/38 CPU processed -> 2.2.22.tiff  |  CPU time: 0.014241s  | saved: processed_cpu_2.2.22.tiff
+[2025-12-01 22:27:19] 34/38 GPU skipped -> 2.2.22.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:20] 35/38 CPU processed -> 2.2.23.tiff  |  CPU time: 0.014042s  | saved: processed_cpu_2.2.23.tiff
+[2025-12-01 22:27:20] 35/38 GPU skipped -> 2.2.23.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:20] 36/38 CPU processed -> 2.2.24.tiff  |  CPU time: 0.016376s  | saved: processed_cpu_2.2.24.tiff
+[2025-12-01 22:27:20] 36/38 GPU skipped -> 2.2.24.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:20] 37/38 CPU processed -> 3.2.25.tiff  |  CPU time: 0.016093s  | saved: processed_cpu_3.2.25.tiff
+[2025-12-01 22:27:20] 37/38 GPU skipped -> 3.2.25.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:20] 38/38 CPU processed -> wash-ir.tiff  |  CPU time: 0.062174s  | saved: processed_cpu_wash-ir.tiff
+[2025-12-01 22:27:20] 38/38 GPU skipped -> wash-ir.tiff  |  reason: CUDA not available
+[2025-12-01 22:27:20] 
+========== Processing Completed ==========
+[2025-12-01 22:27:20] Images attempted: 38
+[2025-12-01 22:27:20] CPU: successful = 38, total CPU time = 0.446250s, avg = 0.011743s
+[2025-12-01 22:27:20] GPU: not used (CUDA not available).
+[2025-12-01 22:27:20] Overall wall-clock time for entire run: 1.344481s
+[2025-12-01 22:27:20] Output saved to: C:/Users/acer/Desktop/IIITD/7thSem/gpu_specialiazation/cudaprojectcourse3/data/output
